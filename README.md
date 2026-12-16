@@ -56,5 +56,5 @@ This repository documents the end-to-end data analytics projects completed durin
 
 ## Contact
 * **LinkedIn:** (https://www.linkedin.com/in/hrishabh-kumar-01b941282)
-* **GitHub:** https://github.com/hrishabh14newstark/
+* **GitHub:** https://github.com/krhrishabh14/
 * **Email:** krhrishabh14@gmail.com
