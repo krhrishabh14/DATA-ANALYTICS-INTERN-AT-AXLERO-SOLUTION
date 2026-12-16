@@ -19,7 +19,9 @@ Projects Summary
 	• Performed data preprocessing, handling missing values, and feature engineering (e.g., RFM metrics: Recency, Frequency, Monetary value).
 	• Segmented customers using clustering techniques to tailor retention strategies.
 	• Trained and evaluated classification models to predict customer churn and identify key churn drivers.
+	
 • Tech Stack: Python, Pandas, NumPy, Scikit-learn, Matplotlib/Seaborn, SQL (update as applicable)
+
 • Repository Link: [Add Project 1 Repo Link Here]
 
 2. Finance & Banking: Credit Risk Scoring and Loan Default Analysis
@@ -30,7 +32,9 @@ Projects Summary
 	• Conducted exploratory data analysis to uncover correlations between borrower demographics, credit history, and default rates.
 	• Engineered financial risk ratios and addressed class imbalance in loan default datasets.
 	• Built credit scoring and classification models to assess the probability of default.
+	
 • Tech Stack: Python, Pandas, Scikit-learn, Statsmodels, Excel/Power BI (update as applicable)
+
 • Repository Link: [Add Project 2 Repo Link Here]
 
 3. Logistics & Supply Chain: Delivery Route Delay and Forecasting
@@ -41,7 +45,9 @@ Projects Summary
 	• Cleaned and merged shipment, route, and warehouse dispatch logs.
 	• Analyzed delay patterns across routes, carriers, weather conditions, and peak periods.
 	• Developed forecasting and regression models to estimate delivery times and optimize route efficiency.
+	
 • Tech Stack: Python, Pandas, Scikit-learn, Time-Series Forecasting, Tableau/Power BI (update as applicable)
+
 • Repository Link: [Add Project 3 Repo Link Here]
 
 Key Takeaways & Skills Applied
