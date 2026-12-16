@@ -1,4 +1,4 @@
-# Data Analytics Internship – Week 1 Training Projects
+# Data Analytics Internship 
 
 **Organization:** Axlero Solution, Gurugram  
 **Role:** Data Analytics Intern  
