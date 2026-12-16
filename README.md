@@ -25,6 +25,7 @@ Projects Summary
 • Repository Link: [Add Project 1 Repo Link Here]
 
 **2. Finance & Banking: Credit Risk Scoring and Loan Default Analysis**
+
 • Objective: Evaluate borrower creditworthiness and analyze historical loan data to minimize default risk.
 
 • Key Tasks:
