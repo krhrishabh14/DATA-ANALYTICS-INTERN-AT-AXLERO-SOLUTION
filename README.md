@@ -21,7 +21,7 @@ This repository documents the end-to-end data analytics projects completed durin
   * Segmented customers using clustering techniques to tailor retention strategies.
   * Trained and evaluated classification models to predict customer churn and identify key churn drivers.
 * **Tech Stack:** Python, Pandas, NumPy, Scikit-learn, Matplotlib/Seaborn, SQL *(update as applicable)*
-* **Repository Link:** `[Add Project 1 Repo Link Here]`
+* **Repository Link:** (https://github.com/hrishabh14newstark/Retail-E-Commerce-Customer-Segmentation-and-Churn-Prediction)
 
 ---
 
@@ -32,7 +32,7 @@ This repository documents the end-to-end data analytics projects completed durin
   * Engineered financial risk ratios and addressed class imbalance in loan default datasets.
   * Built credit scoring and classification models to assess the probability of default.
 * **Tech Stack:** Python, Pandas, Scikit-learn, Statsmodels, Excel/Power BI *(update as applicable)*
-* **Repository Link:** `[Add Project 2 Repo Link Here]`
+* **Repository Link:** (https://github.com/hrishabh14newstark/Finance-Banking-Credit-Risk-Scoring-and-Loan-Default-Analysis)
 
 ---
 
@@ -43,7 +43,7 @@ This repository documents the end-to-end data analytics projects completed durin
   * Analyzed delay patterns across routes, carriers, weather conditions, and peak periods.
   * Developed forecasting and regression models to estimate delivery times and optimize route efficiency.
 * **Tech Stack:** Python, Pandas, Scikit-learn, Time-Series Forecasting, Tableau/Power BI *(update as applicable)*
-* **Repository Link:** `[Add Project 3 Repo Link Here]`
+* **Repository Link:** (https://github.com/hrishabh14newstark/Logistics-Supply-Chain-Delivery-Route-Delay-and-Forecasting)
 
 ---
 
