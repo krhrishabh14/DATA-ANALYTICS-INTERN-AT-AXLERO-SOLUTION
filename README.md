@@ -14,6 +14,7 @@ Projects Summary
 1. Retail & E-Commerce: Customer Segmentation and Churn Prediction
 
 • Objective: Identify distinct customer groups based on purchasing behavior and build a predictive model to flag customers at high risk of churning.
+
 • Key Tasks:
 	• Performed data preprocessing, handling missing values, and feature engineering (e.g., RFM metrics: Recency, Frequency, Monetary value).
 	• Segmented customers using clustering techniques to tailor retention strategies.
@@ -24,6 +25,7 @@ Projects Summary
 2. Finance & Banking: Credit Risk Scoring and Loan Default Analysis
 
 • Objective: Evaluate borrower creditworthiness and analyze historical loan data to minimize default risk.
+
 • Key Tasks:
 	• Conducted exploratory data analysis to uncover correlations between borrower demographics, credit history, and default rates.
 	• Engineered financial risk ratios and addressed class imbalance in loan default datasets.
@@ -34,6 +36,7 @@ Projects Summary
 3. Logistics & Supply Chain: Delivery Route Delay and Forecasting
 
 • Objective: Analyze supply chain bottlenecks, identify root causes of transit delays, and forecast future delivery timelines.
+
 • Key Tasks:
 	• Cleaned and merged shipment, route, and warehouse dispatch logs.
 	• Analyzed delay patterns across routes, carriers, weather conditions, and peak periods.
