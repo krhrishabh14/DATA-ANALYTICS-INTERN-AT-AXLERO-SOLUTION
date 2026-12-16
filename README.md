@@ -11,7 +11,7 @@ This repository documents the end-to-end data analytics projects completed durin
 Projects Summary
 
 
-1. Retail & E-Commerce: Customer Segmentation and Churn Prediction
+**1. Retail & E-Commerce: Customer Segmentation and Churn Prediction**
 
 • Objective: Identify distinct customer groups based on purchasing behavior and build a predictive model to flag customers at high risk of churning.
 
@@ -24,8 +24,7 @@ Projects Summary
 
 • Repository Link: [Add Project 1 Repo Link Here]
 
-2. Finance & Banking: Credit Risk Scoring and Loan Default Analysis
-
+**2. Finance & Banking: Credit Risk Scoring and Loan Default Analysis**
 • Objective: Evaluate borrower creditworthiness and analyze historical loan data to minimize default risk.
 
 • Key Tasks:
@@ -37,7 +36,7 @@ Projects Summary
 
 • Repository Link: [Add Project 2 Repo Link Here]
 
-3. Logistics & Supply Chain: Delivery Route Delay and Forecasting
+**3. Logistics & Supply Chain: Delivery Route Delay and Forecasting**
 
 • Objective: Analyze supply chain bottlenecks, identify root causes of transit delays, and forecast future delivery timelines.
 
